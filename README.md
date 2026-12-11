@@ -49,6 +49,8 @@ I'm **one of two developers** on it, and I **lead the QA team of 3**.
 
 **[house-recon](https://github.com/Reggie-Reuss/house-recon)** — automated residential real-estate due diligence: one address in, a dated-history timeline, red-flag analysis, offer guidance, and a full photo/county-record dossier out. Ships three ways: a single-file Python CLI, a fully client-side [web analyzer](https://reggie-reuss.github.io/house-recon/) (nothing you paste leaves your browser), and a companion extension published on the Chrome and Edge stores that fetches listing pages automatically. A registry-driven Cloudflare Worker pulls county auditor records across 33 counties in Ohio and Indiana, and the offer heuristics are validated against 150 zips spanning all 50 states.
 
+**[Chess Wrapped](https://github.com/Reggie-Reuss/chess-wrapped)** — a Spotify Wrapped–style year in review for any Chess.com or Lichess player, [live on GitHub Pages](https://reggie-reuss.github.io/chess-wrapped/). One username in, a tap-through story, a full report, and a share image out: rating journey, rivals, openings shown on the board, replays of featured games, and a checkmate gallery. Runs entirely in the browser with no build step or dependencies, on a hand-written SAN replayer (about 40× faster than a full rules engine), an animated-GIF encoder (palette quantization, LZW), and a soundtrack synthesized with the Web Audio API. A two-axis style map places each player among Lichess players at the same time control and rating band, using reference tables built from a 690k-game sample of the Lichess open database, then names the famous players whose online games come closest. Opponent lookups run through a rate-limited queue with backoff and a circuit breaker, so heavy traffic stays polite to both sites' public APIs.
+
 **RuneLite** — forked the Flipping Utilities plugin to add SQLite crash-proof storage and GE history import, with upstream PRs to [Flipping-Utilities/rl-plugin](https://github.com/Flipping-Utilities/rl-plugin). [Forensic recovery](https://github.com/Reggie-Reuss/runescape-fu-data-recovery) of ~1,400 lost trade entries from a corrupted NVMe SSD.
 
 **[Ralph Wiggum Manager](https://github.com/Reggie-Reuss/ralph-wiggum-manager)** (archived) — full-stack dashboard for managing autonomous Claude Code loops. 127-endpoint Python API, 17-table SQLite backend, 25-command CLI bridge, 9-page vanilla JS frontend. In production: 908 tasks completed, 98.8% iteration success across 54+ hours unattended.
@@ -60,6 +62,7 @@ I'm **one of two developers** on it, and I **lead the QA team of 3**.
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
